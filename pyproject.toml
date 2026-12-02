@@ -1,0 +1,11 @@
+[project]
+name = "bank-evals-demo"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "inspect-ai>=0.3.292",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.60.0",
+    "pandas>=3.1.1",
+]
